@@ -26,6 +26,8 @@ Then you start a new R project. You get three options:
 
 Choose "Version control" and then clone our Git POST repository to a directory of your liking.
 
+You can also make a clone of this repository to your own GitHub directory and then work from that.
+
 Working on the command line you have to make your own repository first by, for example, typing:
 
 $ mkdir error_worlds
