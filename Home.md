@@ -3,6 +3,7 @@ This Wiki is the basic documentation of the code and data to generate the [Inter
 Everyone is welcome to contribute to this project. To make beginning easier, please find the following pages about:
 
 * [Git basics](Git-basics)
+* [Installing Git and our code](Installing-Git-and-our-code)
 * Using Git in RStudio (our code will be mainly in R, some in Phyton)
 * Using Git on the command line
 * The structure of the code and the input data
