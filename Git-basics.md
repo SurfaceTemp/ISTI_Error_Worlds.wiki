@@ -2,7 +2,7 @@ This page gives a basic overview of Git. The actual commands to use will follow 
 
 Git is a versioning system, which in principle can be used for any type of file. We will mainly use it for coding in R and thus limit our discussion here to using Git for collaborative coding in R.
 
-There is also a much better and more detailed introduction by Damien Irving of the [Software Carpentry](http://software-carpentry.org/) on working with GIT. He works on the command line, which is educational, but also more complicated than using Git in the graphical user interface of RStudio. [Introduction in writing.](http://swcarpentry.github.io/git-novice/) [For visual learners.](https://www.youtube.com/playlist?list=PLkBeePYo-_VCXtMNGDboOL66V-P2-jAoM) The Software Carpentry has many more interesting [lessons](http://software-carpentry.org/lessons.html), from Rstat and Matlab, to Unix and databases.
+There is also a much better and more detailed introduction by Damien Irving of the [Software Carpentry](http://software-carpentry.org/) on working with GIT. He works on the command line, which is educational, but also more complicated than using Git in the graphical user interface of RStudio. [Introduction in writing.](http://swcarpentry.github.io/git-novice/) [For visual learners.](https://www.youtube.com/playlist?list=PLkBeePYo-_VCXtMNGDboOL66V-P2-jAoM) The Software Carpentry has many more interesting [lessons](http://software-carpentry.org/lessons.html), from Rstat and Matlab, to Unix and databases ("Repo" links to related code, "site" to the actual lesson and "reference" to a short sheet with the main commands).
 
 ## Four places
 There are four "places" with code in Git:
