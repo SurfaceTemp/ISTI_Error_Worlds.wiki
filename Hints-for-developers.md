@@ -4,6 +4,8 @@ This page will provide some more detailed information for developers on the use 
 [Commands for using our Wiki](https://help.github.com/articles/github-flavored-markdown/)
 These commands can also be used in the README.md file. The extension .md stands for MarkDown, the default version of the GitHub Wiki. Official MarkDown is different however and also the Wiki and the README are a little different.
 
+[Short GIT info as reference.](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
+
 ## Coding conventions
 Please try to use one file per function. The more functions we use the less conflicts there will be when multiple people are coding simultaneously. Small helper functions for just one function can be put in the same file.
 
