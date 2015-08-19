@@ -1,1 +1,8 @@
-Welcome to the ISTI_Error_Worlds wiki!
+This Wiki is the basic documentation of the code and data to generate the [International Surface Temperature Initiative](http://www.surfacetemperatures.org/) (ISTI) error worlds. This is a repository of the Benchmarking and Assessment Working Group ([BAWG](http://www.surfacetemperatures.org/benchmarking-and-assessment-working-group)) of the ISTI. Together with the [generation of clean data](https://github.com/SurfaceTemp/ISTI_Clean_Worlds) (without inhomogeneities) this will provide a dataset to benchmark (validate) homogenization algorithms, which are used to remove inhomogeneities (non-climatic changes) from climate station data to make more accurate assessments of the true climatic changes.
+
+Everyone is welcome to contribute to this project. To make beginning easier, please find the following pages about:
+
+* Git
+* Using Git in RStudio (our code will be mainly in R, some in Phyton)
+* Using Git on the command line
+* The structure of the code and the input data
