@@ -4,6 +4,6 @@ Everyone is welcome to contribute to this project. To make beginning easier, ple
 
 * [Git basics](Git-basics)
 * [Installing Git and our code](Installing-Git-and-our-code)
-* Using Git in RStudio (our code will be mainly in R, some in Phyton)
-* Using Git on the command line
+* [Using Git in RStudio](https://github.com/SurfaceTemp/ISTI_Error_Worlds/wiki/Using-Git-in-RStudio) (our code will be mainly in R, some in Phyton)
+* [Using Git on the command line](https://github.com/SurfaceTemp/ISTI_Error_Worlds/wiki/Using-Git-on-the-command-line)
 * The structure of the code and the input data
