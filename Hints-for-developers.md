@@ -11,4 +11,4 @@ Please try to use one file per function. The more functions we use the less conf
 
 Please use comments in the code to explain the use of the code below. For longer functions, you may even want to consider to give parts explicit section numbers like in an article to make the structure clearer.
 
-Please use descriptive variables and function names. I use CamelCase for variables and link_file_names_together with underscores to make them visually more different.
+Please use descriptive variables and function names. I use CamelCase for variables and link_words_together with underscores for functions to make variable and function names visually more different.
