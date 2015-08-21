@@ -7,8 +7,8 @@ These commands can also be used in the README.md file. The extension .md stands 
 [Short GIT info as reference.](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
 
 ## Coding conventions
-Please try to use one file per function. The more functions we use the less conflicts there will be when multiple people are coding simultaneously. Small helper functions for just one function can be put in the same file.
+Please try to use one file per function. The more functions we use the less conflicts there will be when multiple people are coding simultaneously. Small helper functions for just one function can be put in the same file. Important.
 
-Please use comments in the code to explain the use of the code below. For longer functions, you may even want to consider to give parts explicit section numbers like in an article to make the structure clearer.
+Please use comments in the code to explain the use of the code below. For longer functions, you may even want to consider to give parts explicit section numbers like in an article to make the structure clearer. Important.
 
-Please use descriptive variables and function names. I use CamelCase for variables and link_words_together with underscores for functions to make variable and function names visually more different.
+Please use descriptive variables and function names. I use CamelCase for variables and link_words_together with underscores for functions to make variable and function names visually more different. Not that important, but nice if you write new code anyway.
